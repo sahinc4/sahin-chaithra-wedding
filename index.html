@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sahin & Chaithra</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    text-align:center;
+    background:#fff;
+}
+
+/* ENTRY */
+#entryScreen {
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+               url('entry-bg.jpg') center/cover no-repeat;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    z-index:9999;
+}
+
+.name {
+    font-family:'Playfair Display',serif;
+    font-size:3rem;
+    text-shadow:0 0 15px rgba(255,255,255,0.9);
+}
+
+.enter-btn {
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    background:#ff4081;
+    color:white;
+}
+
+/* HERO */
+.hero {
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+               url('photo1.jpg') center/cover no-repeat;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:white;
+}
+
+.hero-text {
+    font-size:1.2rem;
+    max-width:80%;
+    margin-bottom:20px;
+    text-shadow:0 0 10px rgba(0,0,0,0.8);
+}
+
+.names {
+    font-family:'Playfair Display',serif;
+    font-size:2.8rem;
+    line-height:1.4;
+}
+
+/* SECTION */
+.section {
+    padding:40px 20px;
+    margin:20px;
+    border-radius:20px;
+    background:#fff7f9;
+}
+
+/* BUTTONS */
+.btn {
+    padding:10px 18px;
+    border-radius:25px;
+    color:white;
+    text-decoration:none;
+    display:inline-block;
+    margin:10px;
+}
+
+.mapbtn { background:#007bff; }
+.yes { background:#28a745; }
+.no { background:#dc3545; }
+
+/* COUNTDOWN */
+#countdown {
+    font-size:1.5rem;
+    font-weight:bold;
+}
+
+/* FAMILY */
+.family-container {
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.family-box {
+    flex:1;
+    min-width:250px;
+    max-width:400px;
+    padding:20px;
+    background:white;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+.family-title {
+    font-family:'Playfair Display',serif;
+    font-size:1.4rem;
+    margin-bottom:10px;
+}
+
+/* DIVIDER */
+.divider {
+    font-size:1.5rem;
+    margin:20px 0;
+}
+
+/* PETALS */
+.petal {
+    position:fixed;
+    top:-10px;
+    width:12px;
+    height:12px;
+    background:pink;
+    border-radius:50%;
+    animation:fall linear infinite;
+}
+
+@keyframes fall {
+    to { transform:translateY(110vh) rotate(360deg);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- ENTRY -->
+<div id="entryScreen">
+    <div class="name">Sahin & Chaithra</div>
+    <button class="enter-btn" onclick="enterSite()">Enter Invitation</button>
+</div>
+
+<audio id="bgMusic" loop>
+<source src="music.mp3">
+</audio>
+
+<div id="mainContent" style="display:none;">
+
+<!-- HERO -->
+<div class="hero">
+
+    <div id="guestName" class="hero-text"></div>
+
+    <div class="hero-text">
+        With hearts full of love and joy, we invite you to be a part of our beautiful beginning.
+    </div>
+
+    <div class="names">
+        Sahin<br>&<br>Chaithra
+    </div>
+
+</div>
+
+<!-- COUNTDOWN -->
+<div class="section">
+    <h2>⏳ Countdown to Muhurtham</h2>
+    <div id="countdown"></div>
+</div>
+
+<!-- WEDDING -->
+<div class="section">
+    <h2>💒 Wedding</h2>
+    <p><b>May 6, 2026</b></p>
+    <p>Muhurtham: "10:20 AM – 10:50 AM"</p>
+    <p>Kadalayi Sree Krishna Temple, Kannur</p>
+</div>
+
+<!-- RECEPTION -->
+<div class="section">
+    <h2>🎉 Reception</h2>
+    <p><b>May 8, 2026 | 5 PM – 9 PM</b></p>
+    <p>Kanaka Beach House, Kannur</p>
+
+    <a class="btn mapbtn" href="https://maps.app.goo.gl/zZXuZpx7uBCsG9BRA?g_st=ic" target="_blank">
+        Open in Maps
+    </a>
+
+    <a class="btn mapbtn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Reception&dates=20260508T113000Z/20260508T153000Z">
+        Add to Calendar
+    </a>
+</div>
+
+<!-- FAMILY -->
+<div class="section">
+    <h2>👨‍👩‍👧 Family</h2>
+
+    <div class="family-container">
+
+        <div class="family-box">
+            <div class="family-title">Groom</div>
+            <p>
+                <b>Sahin C</b><br>
+                Son of Sri Haridasan K & Smt Savitha C<br>
+                "Haritham", Valannur, Kannur
+            </p>
+        </div>
+
+        <div class="family-box">
+            <div class="family-title">Bride</div>
+            <p>
+                <b>Chaithra M</b><br>
+                Daughter of Late Madhavan & Smt Bhavani
+            </p>
+        </div>
+
+    </div>
+
+    <div class="divider">🌿 ❖ 🌿</div>
+
+</div>
+
+<!-- RSVP -->
+<div class="section">
+    <h2>Will You Attend?</h2>
+    <a class="btn yes" href="https://wa.me/918848491262?text=Yes%20I%20will%20attend">Yes</a>
+    <a class="btn no" href="https://wa.me/918848491262?text=No%20I%20cannot%20attend">No</a>
+</div>
+
+</div>
+
+<script>
+// ENTER
+function enterSite(){
+    document.getElementById("entryScreen").style.display="none";
+    document.getElementById("mainContent").style.display="block";
+    document.getElementById("bgMusic").play();
+    petals();
+}
+
+// PERSONALIZED NAME
+const params = new URLSearchParams(window.location.search);
+const name = params.get("name");
+
+document.getElementById("guestName").innerHTML =
+    name ? "Dear " + name + "," : "Dear Guest,";
+
+// COUNTDOWN
+const target=new Date("May 6, 2026 10:20:00").getTime();
+setInterval(()=>{
+    const now=new Date().getTime();
+    const d=target-now;
+
+    const days=Math.floor(d/(1000*60*60*24));
+    const h=Math.floor((d%(1000*60*60*24))/(1000*60*60));
+    const m=Math.floor((d%(1000*60*60))/(1000*60));
+    const s=Math.floor((d%(1000*60))/1000);
+
+    document.getElementById("countdown").innerHTML=
+        days+"d "+h+"h "+m+"m "+s+"s";
+},1000);
+
+// PETALS
+function petals(){
+    setInterval(()=>{
+        const p=document.createElement("div");
+        p.className="petal";
+        p.style.left=Math.random()*100+"%";
+        p.style.animationDuration=(3+Math.random()*5)+"s";
+        document.body.appendChild(p);
+        setTimeout(()=>p.remove(),8000);
+    },300);
+}
+</script>
+
+</body>
+</html>
